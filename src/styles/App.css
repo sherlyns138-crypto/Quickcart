@@ -19,3 +19,40 @@ body {
   margin: 0 auto;
   padding: 20px;
 }
+
+.home-page {
+  padding: 20px 0;
+}
+
+.category-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+
+.category-chip {
+  border: 1px solid #667eea;
+  background: white;
+  color: #333;
+  padding: 10px 16px;
+  border-radius: 999px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.category-chip:hover,
+.category-chip.active {
+  background: #667eea;
+  color: white;
+  border-color: #5561d6;
+}
+
+.filter-info,
+.search-results,
+.no-results {
+  text-align: center;
+  color: #444;
+  margin-bottom: 18px;
+}
